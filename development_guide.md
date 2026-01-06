@@ -1,4 +1,4 @@
-# Super AI IDE
+# Pikachu Code
 
 A powerful AI coding assistant extension for VS Code, powered by **LangGraph** and **OpenRouter**.
 
@@ -21,7 +21,7 @@ A powerful AI coding assistant extension for VS Code, powered by **LangGraph** a
 ## 📁 Project Structure
 
 ```
-super-ai-ide/
+pikachu-code/
 ├── src/
 │   ├── extension.ts          # VS Code extension entry point
 │   ├── SidebarProvider.ts    # Webview provider & UI logic
@@ -142,7 +142,7 @@ npm run watch
 ### Configuration
 
 1. Open VS Code Settings (`Ctrl+,`)
-2. Search for "Super AI IDE"
+2. Search for "Pikachu Code"
 3. Set your **OpenRouter API Key** (or provider-specific key)
 4. Choose your preferred **Provider** (OpenRouter, OpenAI, Anthropic)
 5. Choose your preferred **Model** (default: `deepseek/deepseek-chat`)
@@ -165,7 +165,7 @@ npm run watch
 
 1. Press `F5` in VS Code
 2. A new Extension Development Host window opens
-3. Click the **Super AI** icon in the Activity Bar
+3. Click the **Pikachu Code** icon in the Activity Bar
 
 ### Build for Production
 

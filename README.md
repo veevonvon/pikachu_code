@@ -1,7 +1,7 @@
 # Pikachu Code
 
 <div align="center">
-  <img src="images/demo.png" alt="Super AI IDE Snapshot" width="800" />
+  <img src="images/demo.png" alt="Pikachu Code Snapshot" width="800" />
   
   <br/>
   
