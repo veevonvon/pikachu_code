@@ -33,7 +33,7 @@ export class McpManager {
                 });
 
                 const client = new Client({
-                    name: "super-ai-ide-client",
+                    name: "pikachu-code-client",
                     version: "1.0.0"
                 }, {
                     capabilities: {

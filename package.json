@@ -1,8 +1,8 @@
 {
-    "name": "super-ai-ide",
+    "name": "pikachu-code",
     "publisher": "me",
-    "displayName": "Super AI IDE",
-    "description": "A super AI IDE extension",
+    "displayName": "Pikachu Code",
+    "description": "A focused, AI-driven coding assistant by Pikachu",
     "version": "0.0.1",
     "repository": {
         "type": "git",
@@ -21,37 +21,37 @@
         "viewsContainers": {
             "activitybar": [
                 {
-                    "id": "super-ai-ide-container",
-                    "title": "Super AI",
+                    "id": "pikachu-code-container",
+                    "title": "Pikachu Code",
                     "icon": "media/robot.svg"
                 }
             ]
         },
         "views": {
-            "super-ai-ide-container": [
+            "pikachu-code-container": [
                 {
                     "type": "webview",
-                    "id": "super-ai-ide.sidebarView",
-                    "name": "AI Chat"
+                    "id": "pikachu-code.sidebarView",
+                    "name": "Pikachu Chat"
                 }
             ]
         },
         "configuration": {
-            "title": "Super AI IDE",
+            "title": "Pikachu Code",
             "properties": {
-                "super-ai-ide.openRouterApiKey": {
+                "pikachu-code.openRouterApiKey": {
                     "type": "string",
                     "default": "",
                     "description": "Your OpenRouter API Key",
                     "order": 1
                 },
-                "super-ai-ide.model": {
+                "pikachu-code.model": {
                     "type": "string",
                     "default": "deepseek/deepseek-chat",
                     "description": "The Model ID to use via OpenRouter (recommend models with tool calling support)",
                     "order": 2
                 },
-                "super-ai-ide.provider": {
+                "pikachu-code.provider": {
                     "type": "string",
                     "enum": [
                         "openrouter",
@@ -62,13 +62,13 @@
                     "description": "The AI Provider to use",
                     "order": 3
                 },
-                "super-ai-ide.baseUrl": {
+                "pikachu-code.baseUrl": {
                     "type": "string",
                     "default": "",
                     "description": "Custom Base URL for API calls (optional)",
                     "order": 4
                 },
-                "super-ai-ide.execution.mode": {
+                "pikachu-code.execution.mode": {
                     "type": "string",
                     "enum": [
                         "local",
@@ -78,19 +78,19 @@
                     "description": "Where to execute terminal commands: 'local' (host machine) or 'docker' (container)",
                     "order": 5
                 },
-                "super-ai-ide.execution.containerId": {
+                "pikachu-code.execution.containerId": {
                     "type": "string",
                     "default": "",
                     "description": "Docker Container ID or Name (required if execution mode is 'docker')",
                     "order": 6
                 },
-                "super-ai-ide.execution.shell": {
+                "pikachu-code.execution.shell": {
                     "type": "string",
                     "default": "",
                     "description": "Specific shell to use (e.g., /bin/bash, powershell). Leave empty for system default.",
                     "order": 7
                 },
-                "super-ai-ide.mcpServers": {
+                "pikachu-code.mcpServers": {
                     "type": "object",
                     "default": {},
                     "description": "Configuration for MCP Servers. Format: { \"serverName\": { \"command\": \"...\", \"args\": [...] } }",
@@ -100,15 +100,15 @@
         },
         "commands": [
             {
-                "command": "super-ai-ide.toggleSidebar",
-                "title": "Toggle AI Chat",
+                "command": "pikachu-code.toggleSidebar",
+                "title": "Toggle Pikachu Chat",
                 "icon": "$(hubot)"
             }
         ],
         "menus": {
             "editor/title": [
                 {
-                    "command": "super-ai-ide.toggleSidebar",
+                    "command": "pikachu-code.toggleSidebar",
                     "group": "navigation"
                 }
             ]

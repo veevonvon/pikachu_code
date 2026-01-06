@@ -1,11 +1,11 @@
-# Super AI IDE
+# Pikachu Code
 
 <div align="center">
-  <img src="super-ai-ide/images/demo.png" alt="Super AI IDE Snapshot" width="800" />
+  <img src="images/demo.png" alt="Super AI IDE Snapshot" width="800" />
   
   <br/>
   
-  <h1>PIKA AI IDE</h1>
+  <h1>Pikachu Code</h1>
   <p>
     <b>The First 100% AI-Generated VS Code Extension</b>
   </p>
@@ -38,7 +38,7 @@ This project serves as a proof-of-concept for the future of **Agentic Coding**, 
 
 ## ✨ Product Introduction
 
-**Super AI IDE** is a next-generation coding assistant designed to live directly inside VS Code. Unlike traditional autocomplete tools, Super AI IDE operates as a fully autonomous **Agent**.
+**Pikachu Code** is a next-generation coding assistant designed to live directly inside VS Code. Unlike traditional autocomplete tools, Pikachu Code operates as a fully autonomous **Agent**.
 
 Powered by **LangGraph** and **OpenRouter**, it doesn't just suggest code—it **thinks, plans, and executes**.
 
@@ -82,7 +82,7 @@ The project follows a modular architecture designed by AI:
 3.  **Run the Extension**: Press `F5` in VS Code to launch the Debug Host.
 4.  **Configure**:
     *   Open Settings (`Ctrl+,`).
-    *   Search "Super AI IDE".
+    *   Search "Pikachu Code".
     *   Enter your **OpenRouter API Key**.
 
 ---

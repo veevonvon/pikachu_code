@@ -26,8 +26,8 @@ function getWorkspaceRoot(): string {
  * 格式化文件大小
  */
 function formatFileSize(bytes: number): string {
-    if (bytes < 1024) {return bytes + " B";}
-    if (bytes < 1024 * 1024) {return (bytes / 1024).toFixed(1) + " KB";}
+    if (bytes < 1024) { return bytes + " B"; }
+    if (bytes < 1024 * 1024) { return (bytes / 1024).toFixed(1) + " KB"; }
     return (bytes / (1024 * 1024)).toFixed(1) + " MB";
 }
 
@@ -318,7 +318,7 @@ export function createRunTerminalCommandTool() {
             // 注意：此处不再需要手动调用 confirm，因为 withPermissionCheck 已经处理了
             // 如果 PermissionManager 的 EXECUTE 级别配置了 requiresConfirmation=true，会自动触发确认
 
-            const config = vscode.workspace.getConfiguration('super-ai-ide');
+            const config = vscode.workspace.getConfiguration('pikachu-code');
             const executionMode = config.get<string>('execution.mode') || 'local';
             const containerId = config.get<string>('execution.containerId');
             const userShell = config.get<string>('execution.shell') || undefined;
@@ -334,7 +334,7 @@ export function createRunTerminalCommandTool() {
 
             if (executionMode === 'docker') {
                 if (!containerId) {
-                    throw new Error("Execution mode is 'docker' but 'super-ai-ide.execution.containerId' is not configured.");
+                    throw new Error("Execution mode is 'docker' but 'pikachu-code.execution.containerId' is not configured.");
                 }
 
                 // Construct Docker Command

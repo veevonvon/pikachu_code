@@ -53,7 +53,7 @@ export class SidebarProvider implements vscode.WebviewViewProvider {
 
         // 监听配置变化
         vscode.workspace.onDidChangeConfiguration(e => {
-            if (e.affectsConfiguration('super-ai-ide.mcpServers')) {
+            if (e.affectsConfiguration('pikachu-code.mcpServers')) {
                 this._initMcp();
             }
         });
@@ -104,7 +104,7 @@ export class SidebarProvider implements vscode.WebviewViewProvider {
                 //    break;
                 // }
                 case "openSettings": {
-                    vscode.commands.executeCommand('workbench.action.openSettings', 'super-ai-ide');
+                    vscode.commands.executeCommand('workbench.action.openSettings', 'pikachu-code');
                     break;
                 }
                 case "undoLastMessage": {
@@ -157,7 +157,7 @@ export class SidebarProvider implements vscode.WebviewViewProvider {
     }
 
     private async _initMcp() {
-        const config = vscode.workspace.getConfiguration('super-ai-ide');
+        const config = vscode.workspace.getConfiguration('pikachu-code');
         const mcpServers = config.get<Record<string, McpServerConfig>>('mcpServers') || {};
 
         try {
@@ -186,14 +186,14 @@ export class SidebarProvider implements vscode.WebviewViewProvider {
         }
 
         // 2. Get Settings
-        const config = vscode.workspace.getConfiguration('super-ai-ide');
+        const config = vscode.workspace.getConfiguration('pikachu-code');
         const apiKey = config.get<string>('openRouterApiKey');
         const model = config.get<string>('model') || 'deepseek/deepseek-chat';
 
         if (!apiKey) {
             webviewView.webview.postMessage({
                 type: 'addResponse',
-                value: 'Please set your **OpenRouter API Key** in VS Code Settings (Ctrl+, -> Super AI IDE).'
+                value: 'Please set your **OpenRouter API Key** in VS Code Settings (Ctrl+, -> Pikachu Code).'
             });
             return;
         }

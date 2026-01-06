@@ -2,19 +2,19 @@ import * as vscode from 'vscode';
 import { SidebarProvider } from './SidebarProvider';
 
 export function activate(context: vscode.ExtensionContext) {
-    console.log('Congratulations, your extension "super-ai-ide" is now active!');
+    console.log('Congratulations, your extension "pikachu-code" is now active!');
 
     const sidebarProvider = new SidebarProvider(context);
     context.subscriptions.push(
         vscode.window.registerWebviewViewProvider(
-            "super-ai-ide.sidebarView",
+            "pikachu-code.sidebarView",
             sidebarProvider
         )
     );
 
     context.subscriptions.push(
-        vscode.commands.registerCommand("super-ai-ide.toggleSidebar", () => {
-            vscode.commands.executeCommand("super-ai-ide.sidebarView.focus");
+        vscode.commands.registerCommand("pikachu-code.toggleSidebar", () => {
+            vscode.commands.executeCommand("pikachu-code.sidebarView.focus");
         })
     );
 

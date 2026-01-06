@@ -181,7 +181,7 @@ export class PermissionManager {
      * 从 VS Code 设置加载权限配置
      */
     private loadSettings() {
-        const config = vscode.workspace.getConfiguration("super-ai-ide");
+        const config = vscode.workspace.getConfiguration("pikachu-code");
         this.autoApproveRead = config.get<boolean>("autoApproveReadOperations", true);
         this.autoApproveWrite = config.get<boolean>("autoApproveWriteOperations", false);
     }
@@ -369,7 +369,7 @@ export class PermissionManager {
             for (const sensitive of sensitivePaths) {
                 if (affectedPath.includes(sensitive)) {
                     warnings.push(`⚠️ Operation affects sensitive path: ${sensitive}`);
-                    if (estimatedImpact === "low") {estimatedImpact = "medium";}
+                    if (estimatedImpact === "low") { estimatedImpact = "medium"; }
                 }
             }
         }
