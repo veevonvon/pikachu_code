@@ -10,7 +10,7 @@
     },
     "license": "MIT",
     "engines": {
-        "vscode": "^1.80.0"
+        "vscode": "^1.100.0"
     },
     "categories": [
         "Other"
@@ -19,20 +19,21 @@
     "main": "./out/extension.js",
     "contributes": {
         "viewsContainers": {
-            "activitybar": [
+            "secondarySideBar": [
                 {
-                    "id": "pikachu-code-container",
+                    "id": "pikachu-code-secondary-container",
                     "title": "Pikachu Code",
                     "icon": "media/robot.svg"
                 }
             ]
         },
         "views": {
-            "pikachu-code-container": [
+            "pikachu-code-secondary-container": [
                 {
                     "type": "webview",
                     "id": "pikachu-code.sidebarView",
-                    "name": "Pikachu Chat"
+                    "name": "Pikachu Chat",
+                    "icon": "media/robot.svg"
                 }
             ]
         },
